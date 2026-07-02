@@ -1,5 +1,4 @@
 <div align="center">
-  <h1 align="center">khmtdnv</h1>
   <p><strong>Python Backend Developer</strong></p>
 </div>
 <div align="center">
