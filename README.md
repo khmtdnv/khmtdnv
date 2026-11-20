@@ -1,5 +1,5 @@
 <div align="center">
-  <p><strong>Python Backend Developer</strong></p>
+  <p><strong>Python Developer</strong></p>
 </div>
 <div align="center">
   <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" />
